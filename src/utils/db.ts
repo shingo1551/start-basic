@@ -73,7 +73,7 @@ export async function updatePost(id: number, patch: Partial<Omit<Post, 'id'>>): 
   if (!existing) {
     throw new Error(`Post ${id} not found`)
   }
-  await db.put('posts', { ...existing, ...patch } as Post, id)
+  await db.put('posts', { ...existing, ...patch, id } as Post)
   return { ...existing, ...patch } as Post
 }
 
