@@ -112,6 +112,14 @@ function RootDocument({ children }: { children: React.ReactNode }) {
             Deferred
           </Link>{' '}
           <Link
+            to="/indexeddb"
+            activeProps={{
+              className: 'font-bold',
+            }}
+          >
+            IndexedDB
+          </Link>{' '}
+          <Link
             // @ts-expect-error
             to="/this-route-does-not-exist"
             activeProps={{
